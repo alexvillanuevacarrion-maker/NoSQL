@@ -1,0 +1,101 @@
+eq_id,country,region,seismic_zone,latitude,longitude,depth_km,magnitude_mw,tsunami_potential,event_time
+b474c93b-9e32-4fe2-8171-f72cbc10bf5a,Japan,Region 49,Pacific Ring of Fire,-72.3021,140.952,603.64,8.33,True,2021-03-14 00:00:00
+63ec6190-ff9a-435d-b685-763f06286a9d,Japan,Region 29,Pacific Ring of Fire,-57.079,-88.4405,395.6,8.84,True,2021-05-17 00:00:00
+20c714a0-d88a-4a71-9ce8-351f14f74f37,Japan,Region 4,Pacific Ring of Fire,22.1536,-174.2614,671.07,7.66,True,2023-10-22 00:00:00
+0ead4a63-c83d-44c7-83d4-4959723fabd9,Japan,Region 30,Pacific Ring of Fire,80.1702,-145.0133,84.73,7.67,True,2022-04-06 00:00:00
+3a5e94ae-3cd5-4fac-8c5d-1e33a220bece,Japan,Region 25,Pacific Ring of Fire,16.0129,12.0183,624.99,8.31,True,2024-04-19 00:00:00
+617569e8-59ee-41e4-be3b-2aac96d54fc5,Japan,Region 8,Pacific Ring of Fire,-27.1917,-29.7549,395.79,7.66,True,2022-06-27 00:00:00
+a44ba6c2-6e48-45e9-ba2d-13839e2aa713,Japan,Region 26,Pacific Ring of Fire,-25.4756,18.5142,648.42,7.48,True,2020-09-22 00:00:00
+fa18e3d7-2abf-4b45-9b8b-0f3bbdc426b4,Japan,Region 42,Pacific Ring of Fire,-25.7798,-15.2267,363.36,8.37,True,2016-03-09 00:00:00
+b5555858-0e77-45f0-98a7-cf0eb1963633,Japan,Region 35,Pacific Ring of Fire,20.032,-94.6845,497.66,8.8,True,2019-11-06 00:00:00
+8a0111f3-f789-4b2d-ab37-cbe3d86a77c4,Japan,Region 3,Pacific Ring of Fire,55.0078,39.659,145.26,7.29,True,2018-01-22 00:00:00
+8f9677bd-9de2-48d0-b8a9-f9bacb36d84f,Japan,Region 44,Pacific Ring of Fire,-50.2105,139.5905,652.51,8.8,True,2020-12-14 00:00:00
+a8d7ee9e-368b-41ce-bb2f-025fd6180b0b,Japan,Region 15,Pacific Ring of Fire,-30.5116,-98.0523,313.21,8.67,True,2020-03-01 00:00:00
+d49887f5-494d-4223-a438-48bf6ac7dda8,Japan,Region 23,Pacific Ring of Fire,6.6588,1.7936,237.91,7.69,True,2017-04-10 00:00:00
+3e91794e-0e4f-4b7e-9c81-2824c9fbfe22,Japan,Region 5,Pacific Ring of Fire,-35.7921,-176.7593,261.33,7.38,True,2020-07-18 00:00:00
+05ccbfdf-ebba-4653-8bf7-5d4f77cb8325,Japan,Region 28,Pacific Ring of Fire,84.3078,-127.835,519.3,7.27,True,2017-08-10 00:00:00
+cdb1b93e-1226-4578-9f15-7c426b564913,Japan,Region 37,Pacific Ring of Fire,-57.7895,-140.436,225.04,7.82,True,2018-02-25 00:00:00
+a562423f-6940-409f-848f-3f0b40ebfebe,Japan,Region 13,Pacific Ring of Fire,66.6153,-33.1109,673.21,8.01,True,2016-11-28 00:00:00
+d7298d4e-6188-437e-95e3-7d804ab0d476,Japan,Region 6,Pacific Ring of Fire,46.1111,-62.8265,42.12,7.27,True,2024-08-09 00:00:00
+4e43f8ff-6fd0-4dae-87a3-39974c775f83,Japan,Region 41,Pacific Ring of Fire,-50.5579,-25.2906,326.56,8.78,True,2022-04-05 00:00:00
+8cb32a07-62af-4926-aecc-baeac3ada175,Japan,Region 21,Pacific Ring of Fire,17.8966,135.5359,664.38,8.97,True,2017-07-07 00:00:00
+294d8f79-6b85-47c3-9a4d-cc7b47880e3f,Chile,Region 23,Nazca Plate Boundary,-45.5065,-104.4289,343.39,3.12,True,2022-02-07 00:00:00
+a6d53aea-b135-45f6-bb92-8895bf7069d4,Japan,Region 15,Pacific Ring of Fire,-73.6638,139.6986,168.7,5.68,True,2024-05-31 00:00:00
+145042c9-6e44-46c0-8bce-f8cff396910b,Chile,Region 2,Nazca Plate Boundary,47.3615,48.4606,651.63,3.97,False,2022-03-16 00:00:00
+ab5810d1-184c-4511-977a-3c5cf3f9413d,Japan,Region 7,Pacific Ring of Fire,63.3577,46.4014,31.62,3.11,False,2018-02-06 00:00:00
+5b018ac8-f614-4d9d-abdb-dc1359014e5b,Indonesia,Region 36,Sunda Megathrust,-64.5231,-27.249,696.66,6.4,False,2022-09-26 00:00:00
+99dea5e2-43e6-43dc-90fa-909427a2671f,Italy,Region 29,Apennine Fault,13.5179,6.4589,338.45,5.12,True,2019-06-06 00:00:00
+83414f10-19df-4d17-b360-49223bcb8391,USA,Region 1,San Andreas Fault,27.148,-142.8544,41.27,6.9,True,2014-08-12 00:00:00
+edf92d5f-635c-4577-8f4d-6a77a98cd57c,Italy,Region 27,Apennine Fault,-65.4645,-92.7464,259.29,6.04,False,2014-12-19 00:00:00
+ebcee3b5-4266-4d75-ae0f-3516f9e44f5d,USA,Region 9,San Andreas Fault,65.2414,164.5143,305.95,6.6,True,2013-08-16 00:00:00
+41cb558f-894a-43e9-9760-247f00f96629,Japan,Region 16,Pacific Ring of Fire,-49.581,49.5648,582.48,3.86,True,2021-02-05 00:00:00
+33d9a932-5948-4f0f-aba3-8334036af729,USA,Region 44,San Andreas Fault,34.6837,-81.1696,612.25,5.73,True,2021-02-26 00:00:00
+95d5add0-e5eb-421e-a3d8-45cb45876b15,Chile,Region 24,Nazca Plate Boundary,52.9667,-70.2778,595.99,6.75,False,2020-08-27 00:00:00
+a07d3db4-8aac-4da7-9f94-fb67c50297ce,USA,Region 6,San Andreas Fault,-41.6995,177.8621,652.49,2.55,True,2024-02-11 00:00:00
+8e2b82ab-21f3-460c-be77-7a974b85e7cc,Indonesia,Region 15,Sunda Megathrust,78.1227,-119.1114,266.78,2.57,True,2023-12-19 00:00:00
+9060c111-7420-45ac-9e3c-f1a182d6d2f3,Italy,Region 35,Apennine Fault,75.4843,137.6655,72.09,5.75,False,2013-02-13 00:00:00
+38eb3391-6db8-44f2-b128-2dd39aaf190f,Chile,Region 35,Nazca Plate Boundary,85.5289,88.0696,60.79,5.38,False,2016-02-29 00:00:00
+6af8a24c-f105-4896-98b8-bee73f4c669d,USA,Region 25,San Andreas Fault,88.3807,77.7476,413.99,6.41,True,2023-07-11 00:00:00
+9fd96b29-ab12-42a8-a077-91d5bb89da34,Japan,Region 7,Pacific Ring of Fire,-3.392,-15.5847,70.82,4.58,True,2024-04-02 00:00:00
+6c47ed71-c710-449d-93a1-eb8dc0c0b658,USA,Region 36,San Andreas Fault,3.5287,77.9605,99.21,3.65,True,2021-12-27 00:00:00
+7f11f046-5774-4433-a7bd-674beac4d06f,Chile,Region 32,Nazca Plate Boundary,61.544,-149.6723,103.39,5.09,True,2012-02-21 00:00:00
+f180d4fb-d7ab-49af-a37c-49cc029d8dae,USA,Region 27,San Andreas Fault,-80.4945,-92.6778,118.74,3.06,True,2017-03-28 00:00:00
+3ea5ab1d-837b-4030-b518-7b0febc73233,Chile,Region 32,Nazca Plate Boundary,76.49,127.3559,174.19,3.04,True,2024-10-14 00:00:00
+b3ce1f04-6221-4916-afca-b363fc08dcd9,USA,Region 42,San Andreas Fault,19.6313,-132.7273,102.82,5.24,True,2017-02-20 00:00:00
+89a47228-40c0-44f4-87b4-6cd223e02935,Indonesia,Region 45,Sunda Megathrust,67.9101,-163.7501,79.4,4.93,False,2016-08-06 00:00:00
+5e1bafc7-61cb-4a3a-9358-d407eea6e958,Italy,Region 9,Apennine Fault,-58.0778,16.9198,380.6,5.69,True,2016-09-07 00:00:00
+ccad15c5-22bf-4f6e-8aca-7a3351127f5c,Japan,Region 49,Pacific Ring of Fire,30.9702,159.8501,190.08,5.99,False,2011-08-28 00:00:00
+82004e8c-e4c8-46ef-98dc-dbc94b227344,Italy,Region 8,Apennine Fault,43.9235,151.7729,226.75,6.89,True,2013-08-05 00:00:00
+dee9ad15-d7db-4ebe-8d73-7a1afb49a041,Italy,Region 24,Apennine Fault,-39.6025,119.5238,622.21,6.26,False,2011-05-25 00:00:00
+fb555c5b-f444-4ebb-8633-dd3b240ada73,Indonesia,Region 45,Sunda Megathrust,-11.1956,125.8329,428.07,6.36,True,2011-10-06 00:00:00
+51bcef3c-e3dd-4781-8280-ee8d4856877c,USA,Region 4,San Andreas Fault,-68.78,116.2617,217.77,4.63,True,2017-02-02 00:00:00
+a7a478da-0195-4a8c-bb7a-dcd9ffc6ed5d,Indonesia,Region 26,Sunda Megathrust,33.2297,-62.3902,511.81,3.62,True,2013-04-17 00:00:00
+b97c597a-aac5-4ad3-bda2-e7d6fc79a16e,Italy,Region 15,Apennine Fault,-84.7729,13.923,448.74,2.73,False,2024-03-26 00:00:00
+3d938004-3170-4993-a78f-3e1c63cb0609,Indonesia,Region 35,Sunda Megathrust,67.2989,37.9404,384.35,4.98,False,2024-10-22 00:00:00
+d718d7d2-d28a-44f8-8b7d-0cf95ed228b6,Japan,Region 16,Pacific Ring of Fire,89.2904,-79.9532,512.54,3.92,True,2013-01-27 00:00:00
+bc24a96d-7018-4e67-886f-0a2fd761f460,Chile,Region 11,Nazca Plate Boundary,-62.3362,-69.7411,239.88,6.73,True,2011-12-27 00:00:00
+e46dc350-f38f-4b1a-b148-d448855a7c6a,Chile,Region 34,Nazca Plate Boundary,48.8955,61.0428,688.36,4.04,True,2012-08-18 00:00:00
+92ddf91d-492b-4ce4-97fb-fa87779d910f,Japan,Region 31,Pacific Ring of Fire,41.8858,-16.3014,560.55,6.02,True,2012-05-03 00:00:00
+5e270d29-d9a7-40a6-82ab-64bca1464368,USA,Region 8,San Andreas Fault,-25.7276,15.5222,140.27,3.93,True,2020-11-07 00:00:00
+53ff4b8d-462e-4638-b93d-4fac973f5f7d,Italy,Region 5,Apennine Fault,-75.3538,-44.401,270.94,4.21,False,2018-06-14 00:00:00
+c27dfc50-6c17-4bb8-a75c-4d9791bb7e44,Chile,Region 18,Nazca Plate Boundary,64.4271,76.8393,345.72,5.84,True,2024-01-13 00:00:00
+031a9b70-94cf-4114-9a3b-60d369df7dc4,USA,Region 1,San Andreas Fault,-55.3759,72.1497,680.48,3.17,True,2021-09-09 00:00:00
+a40f7a07-4c42-4fcc-a4b4-1975f4c9da73,Japan,Region 39,Pacific Ring of Fire,-44.1743,132.7804,316.43,6.73,False,2013-11-07 00:00:00
+9c02a3f0-890c-4a80-ac1e-ac68767b18f9,Italy,Region 30,Apennine Fault,86.3261,-120.2393,208.46,5.55,True,2020-01-07 00:00:00
+170f042e-43d0-49a0-972f-de105e139e55,Italy,Region 24,Apennine Fault,-35.9078,19.4892,509.24,6.2,False,2018-11-23 00:00:00
+d860d505-a335-4e19-830d-afdc7747eb98,Indonesia,Region 41,Sunda Megathrust,-56.2284,-4.2543,635.87,5.99,True,2023-07-02 00:00:00
+3376d31a-77f5-4731-9f35-aecccff0fd0f,USA,Region 23,San Andreas Fault,-42.3933,135.8568,529.66,2.97,False,2020-07-15 00:00:00
+2e4104cb-f34d-4c25-b981-9904aff713bb,Italy,Region 6,Apennine Fault,16.6725,144.2763,604.85,4.34,False,2016-09-24 00:00:00
+0a233369-0b6b-4123-b723-ec1a880dc76f,Chile,Region 50,Nazca Plate Boundary,-15.0166,-17.309,693.48,2.92,True,2013-12-17 00:00:00
+62ac884e-1616-4cc9-9cfd-3b73c44cf34f,Japan,Region 29,Pacific Ring of Fire,-80.8527,-138.7005,315.63,3.68,False,2016-04-13 00:00:00
+40ad72b3-368c-4d3a-bc09-224342ba3ef3,Japan,Region 36,Pacific Ring of Fire,30.8,89.1395,522.25,6.58,True,2017-01-24 00:00:00
+3d261e04-ca7f-48de-b1c7-342be05959d3,Italy,Region 48,Apennine Fault,-22.6454,-13.9792,699.46,6.17,False,2024-02-09 00:00:00
+96ecb974-d282-4c08-8bb2-69ee53eeffd7,Italy,Region 23,Apennine Fault,4.8916,-22.2998,498.36,5.02,False,2015-08-03 00:00:00
+4e2805f7-226b-49a9-bc52-770382ef3053,Italy,Region 32,Apennine Fault,-9.3204,113.3655,116.47,3.65,True,2016-06-01 00:00:00
+90351cc6-c240-4875-8e92-df625a022c0a,Italy,Region 6,Apennine Fault,2.4287,-130.1686,201.47,5.75,False,2015-05-26 00:00:00
+e26b840c-e62e-47d6-945d-f6a601f2c3e6,USA,Region 33,San Andreas Fault,-76.4949,27.6455,344.24,6.77,False,2016-10-31 00:00:00
+c44c2587-d076-4f50-b7a8-9d96af575e00,Italy,Region 21,Apennine Fault,29.3631,4.718,574.62,6.2,False,2018-06-29 00:00:00
+98fcd88b-eb1a-4442-a570-873602a935ed,Chile,Region 26,Nazca Plate Boundary,-27.8777,-40.7997,573.13,5.48,False,2012-04-01 00:00:00
+e4233acd-f470-4390-b795-937a9495d6f2,Indonesia,Region 18,Sunda Megathrust,88.2699,-50.99,450.05,3.38,True,2018-11-25 00:00:00
+b666f1a8-136c-4d82-80b3-fe201c62a39e,USA,Region 25,San Andreas Fault,-79.0741,-92.2716,134.08,3.04,True,2014-06-14 00:00:00
+01e99d59-25bb-4bc2-be22-d4535306dc65,Indonesia,Region 4,Sunda Megathrust,-31.8654,103.7184,527.43,5.53,False,2021-07-01 00:00:00
+0e35055f-84f1-4d2c-a30e-4a9076c4ff7b,Chile,Region 11,Nazca Plate Boundary,-30.9357,-171.9685,271.28,4.27,True,2012-12-31 00:00:00
+ca1c1ed7-c1aa-4411-8f81-79acdf6ad9c3,Indonesia,Region 12,Sunda Megathrust,-43.7445,-155.1442,50.93,3.23,False,2014-05-21 00:00:00
+27b674e9-498d-4440-9468-1a9a2e38054e,Chile,Region 30,Nazca Plate Boundary,-27.4827,138.2014,241.24,4.91,False,2019-05-30 00:00:00
+fcf51403-b695-45a7-88c1-e3409978faba,USA,Region 34,San Andreas Fault,-86.3821,-54.0483,677.29,4.75,True,2011-05-15 00:00:00
+8a07904e-b70b-4cd8-8aab-b9e571d06bb5,Indonesia,Region 22,Sunda Megathrust,46.4363,40.7716,615.43,5.11,True,2024-01-18 00:00:00
+7e92bca2-a1b8-41f4-b23d-2b7ef93e8385,Chile,Region 46,Nazca Plate Boundary,-64.7169,50.2399,298.28,5.09,True,2019-08-30 00:00:00
+c2d6534e-6643-4a5b-9692-ac9be9f7447d,Indonesia,Region 15,Sunda Megathrust,-2.8605,58.1094,163.99,4.04,True,2012-11-17 00:00:00
+fbddb3a5-30d6-4b98-8c49-6cb74d6d9119,Italy,Region 28,Apennine Fault,34.6846,61.0895,275.02,4.95,False,2010-03-23 00:00:00
+2e6ca657-921a-48ba-8c20-0e01cd26b359,Chile,Region 49,Nazca Plate Boundary,66.8291,145.7648,92.79,6.4,True,2013-02-01 00:00:00
+b17a9923-a46e-4708-8cb4-6de067837e83,Japan,Region 44,Pacific Ring of Fire,-13.2156,64.7509,563.09,6.71,False,2014-07-25 00:00:00
+28d8ac91-c5f3-4c49-abca-d0e97d72ca2a,Italy,Region 4,Apennine Fault,52.5272,-89.796,593.87,4.24,True,2016-01-26 00:00:00
+6af24a0e-584c-4a6c-b7ab-4b604ed16f77,USA,Region 13,San Andreas Fault,83.2601,127.1565,34.09,3.52,False,2011-08-04 00:00:00
+7b7113f0-2310-4eda-ba4b-e26f5a66ce46,Japan,Region 50,Pacific Ring of Fire,50.1939,-176.1275,194.56,6.23,True,2010-06-03 00:00:00
+a4d8254d-3bf1-4555-83db-ec30072ad9aa,Chile,Region 36,Nazca Plate Boundary,-68.5345,-85.8362,387.11,6.44,False,2011-01-12 00:00:00
+f28c2536-64af-446a-a07f-67ef9e0ca733,Italy,Region 50,Apennine Fault,-44.5767,-2.9464,681.58,6.63,True,2024-05-23 00:00:00
+9d53dca4-a5dc-4f1d-a819-39e7305bedbf,Japan,Region 17,Pacific Ring of Fire,14.0194,98.2048,179.57,2.69,False,2018-05-21 00:00:00
+73839f5b-5056-412f-af1e-5ea98b19e307,Japan,Region 49,Pacific Ring of Fire,20.9435,36.2571,489.34,6.1,True,2012-01-25 00:00:00
+12d7145b-8969-46e9-972e-a897712794e6,USA,Region 25,San Andreas Fault,-35.5808,-122.765,93.67,5.42,True,2022-03-12 00:00:00
+f9c00610-fb55-43dc-abea-6ff533e527f5,Italy,Region 15,Apennine Fault,-10.1343,-164.8406,295.8,3.46,False,2014-02-16 00:00:00
+7e27da81-5b10-4b3f-a1e2-6935ed8698a4,Indonesia,Region 7,Sunda Megathrust,-12.3156,108.1295,295.18,4.92,True,2018-10-15 00:00:00
